@@ -1,0 +1,1 @@
+Update lists for Digital Spot apps. Please do not change the files in this folder.
